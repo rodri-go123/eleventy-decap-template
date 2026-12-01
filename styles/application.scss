@@ -97,6 +97,15 @@ figcaption {
   opacity: 0.6;
 }
 
+// Vimeo embeds
+
+iframe[title="vimeo-player"] {
+  width: fit-content !important;
+  max-width: 70%;
+  height: 500px;
+  background-color: var(--black-grey);
+}
+
 // Media Queries //
 
 // Monitors, large laptops //
