@@ -1,16 +1,8 @@
 title: Andrea Mammarella
 nav:
-  - label: Portfolio
+  - label: Work
     url: /portfolio/
   - label: The Smelling Brain
     url: /content/projects/2026-06-tsb-archive-edition/
   - label: About
     url: /about/
-footer:
-  text: Continue the conversation
-  links:
-    - label: Email
-      url: mailto:andrea.mammarella@example.com
-    - label: Research archive
-      url: https://example.com/andrea-mammarella
-  info: © 2026 Andrea Mammarella. Fictional portfolio for demonstration purposes.
