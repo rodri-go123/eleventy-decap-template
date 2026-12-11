@@ -91,19 +91,20 @@
 
   .nav-wrapper {
     flex-direction: column;
-    gap: 12px;
+    gap: var(--spacer);
   }
 
   .nav-left, .nav-right {
-    justify-content: start !important;
+    justify-content: space-between !important;
   }
 
   .nav-right {
-    gap: 5%;
+    flex-wrap: wrap;
+    gap: 8px 20px;
   }
 
   .nav-btn {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     text-decoration: underline !important;
   }
 

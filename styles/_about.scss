@@ -45,11 +45,21 @@
 
 @media (width <= 700px) {
   .about-page-container {
-    padding-top: 40px;
+    padding-top: calc(var(--spacer) * 2);
   }
 
   .about-body h1 {
-    font-size: clamp(3.2rem, 16vw, 6rem);
+    font-size: clamp(2.4rem, 11vw, 4rem);
+    line-height: 0.98;
+  }
+
+  .about-body h2 {
+    margin-bottom: calc(var(--spacer) * 2);
+    font-size: 1.35rem;
+  }
+
+  .about-body p {
+    margin-bottom: var(--spacer);
   }
 
   .about-body p,
@@ -59,6 +69,10 @@
   .about-body h4,
   .about-body h5,
   .about-body h6 {
+    width: 100%;
+  }
+
+  .about-body figure img {
     width: 100%;
   }
 }

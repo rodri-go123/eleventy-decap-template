@@ -102,11 +102,13 @@
 }
 
 @media (width <= 700px) {
-	.project-page-container { padding-top: 40px; }
+	.project-page-container {
+		padding-top: calc(var(--spacer) * 1.5);
+	}
 	#project-head {
 		flex-direction: column;
-		gap: 32px;
-		margin-bottom: 72px;
+		gap: calc(var(--spacer) * 1.5);
+		margin-bottom: calc(var(--spacer) * 2.5);
 		width: 100%;
 	}
 	.pr-head-info,
@@ -114,9 +116,47 @@
 		flex: 0 0 100%;
 		width: 100%;
 	}
-	.pr-page-title { font-size: clamp(3.2rem, 16vw, 6rem); }
+	.pr-page-title {
+		font-size: clamp(2.4rem, 11vw, 4rem);
+		line-height: 0.98;
+	}
+	.pr-page-subtitle {
+		margin-top: calc(var(--spacer) * 1.25);
+		margin-bottom: var(--spacer);
+		font-size: 1.35rem;
+		line-height: 1.18;
+	}
+	.pr-page-info {
+		font-size: 1rem;
+	}
+	.project-body {
+		font-size: 1rem;
+	}
+	.project-body h1 {
+		font-size: 2.4rem;
+	}
+	.project-body h2 {
+		margin-bottom: calc(var(--spacer) * 1.5);
+		font-size: 1.35rem;
+	}
+	.project-body p {
+		margin-bottom: var(--spacer);
+	}
+	.project-body p,
+	.project-body h1,
+	.project-body h2,
+	.project-body h3,
+	.project-body h4,
+	.project-body h5,
+	.project-body h6 {
+		width: 100%;
+	}
+	.project-body iframe[title="vimeo-player"] {
+		max-width: 100%;
+	}
 	.project-body figure img.small,
 	.project-body figure img.medium,
-	.project-body figure img.large { width: 100%; }
+	.project-body figure img.large,
+	.project-body figure img { width: 100%; }
 	.project-body figcaption { max-width: 100%; }
 }

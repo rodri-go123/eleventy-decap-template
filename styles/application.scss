@@ -150,4 +150,19 @@ iframe[title="vimeo-player"] {
     --page-width: 92vw;
   }
 
+  #main {
+    align-items: flex-start;
+  }
+
+  .full-width {
+    width: var(--page-width);
+  }
+
+  iframe[title="vimeo-player"] {
+    width: 100% !important;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
 }

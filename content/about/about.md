@@ -1,5 +1,5 @@
 ---
-title: About
+title: About | Andrea Mammarella
 layout: _pages/about.njk
 ---
 ![](/uploads/about-picture.jpg " "){.medium}
