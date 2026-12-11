@@ -1,6 +1,5 @@
 # Node & Package Management
 node_modules/
-package-lock.json
 yarn.lock
 
 # Build Artifacts
