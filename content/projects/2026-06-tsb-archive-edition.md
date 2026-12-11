@@ -8,6 +8,7 @@ date: 2026-06-10
 thumbnail: /uploads/tsb-archive-edition-01-cover.jpg
 imageAlt: The Smelling Brain Archive Edition cover
 highlight: false
+permalink: "/the-smelling-brain/"
 ---
 
 ## Limited archive preserving the four olfactory compositions developed for The Smelling Brain installation.

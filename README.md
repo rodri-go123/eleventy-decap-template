@@ -145,7 +145,10 @@ date: 2024-06-01
 thumbnail: /uploads/my-image.jpg
 imageAlt: "Description for screen readers"
 highlight: false
+permalink: "/custom-project-url/" # optional; omit to use the default project URL
 ```
+
+The optional `permalink` field can also be edited from the Decap CMS project editor. Use a full path with leading and trailing slashes, such as `/the-smelling-brain/`.
 
 ### Images
 Upload images to `content/uploads/`. During a production build, they are converted to WebP and placed in `content/uploads/_processed/`. Eleventy then copies the processed images to `_site/uploads/`, overwriting the originals so the live site always serves WebP. The `_processed/` folder is gitignored.
